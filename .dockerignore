@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+.git
+.gitignore
+*.md
+samples
+generated
+.gemini
+.agent
