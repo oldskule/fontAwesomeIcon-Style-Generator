@@ -2,6 +2,8 @@
 
 Upload or paste any SVG icon and instantly generate all **FontAwesome-inspired style variations**: Solid, Regular, Light, Thin, Duotone, and Sharp variants.
 
+For best results, upload a sharp/solid SVG.
+
 ---
 
 ## Quick Start
